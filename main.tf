@@ -1,8 +1,8 @@
 
 provider "aws" {
   region = "us-east-1"
-  access_key = "AKIAYMLJCI33SPBLOV5S"
-  secret_key = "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"
+  access_key = ""
+  secret_key = ""
 
 }
 resource "aws_instance" "instance_1" {
